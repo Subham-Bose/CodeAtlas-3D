@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../CodeAtlas.Application/CodeAtlas.Application.csproj" />
+  <Project Path="../CodeAtlas.Application.Tests/CodeAtlas.Application.Tests.csproj" />
+  <Project Path="../CodeAtlas.Contracts/CodeAtlas.Contracts.csproj" />
+  <Project Path="CodeAtlas.Api.csproj" />
+</Solution>
