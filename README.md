@@ -7,7 +7,19 @@ repository, infrastructure, model) and how the types depend on each other, and d
 as a diagram: one column per layer (endpoints → services → interfaces → repositories →
 infrastructure), a card per component and arrows for the dependencies.
 
-> _Add a screenshot of the diagram here: `docs/screenshot.png`_
+## Screenshots
+
+### Architecture Overview
+
+Explore the architecture of a .NET solution through an interactive dependency graph. Components are grouped by architectural layers, with relationships displayed between them.
+
+![CodeAtlas 3D Architecture Overview](docs/screenshots/architecture-overview.png)
+
+### Component Details
+
+Select any component to inspect its category, type, project, namespace, qualified name and other available details.
+
+![CodeAtlas 3D Component Details](docs/screenshots/component-details.png)
 
 ## Features
 
