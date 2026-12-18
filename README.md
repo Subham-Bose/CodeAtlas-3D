@@ -13,13 +13,15 @@ infrastructure), a card per component and arrows for the dependencies.
 
 Explore the architecture of a .NET solution through an interactive dependency graph. Components are grouped by architectural layers, with relationships displayed between them.
 
-![CodeAtlas 3D Architecture Overview](docs/screenshots/architecture-overview.png)
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/77ba624b-dd23-459a-8291-3ffc70b49c5f" />
+
 
 ### Component Details
 
 Select any component to inspect its category, type, project, namespace, qualified name and other available details.
 
-![CodeAtlas 3D Component Details](docs/screenshots/component-details.png)
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/1601ff94-9e2f-45e3-bb31-c2103781a670" />
+
 
 ## Features
 
